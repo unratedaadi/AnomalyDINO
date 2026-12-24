@@ -136,3 +136,7 @@ If you find this repository useful in your research/project, please consider cit
       url={https://arxiv.org/abs/2405.14529}, 
 }
 ```
+# AnomalyDINO
+# AnomalyDINO
+# AnomalyDINO
+# AnomalyDINO
